@@ -23,11 +23,11 @@
    "tintColor": "007AFF",
    "category": "utilities",
    "version": "3.8.16",
-   "versionDate": "2026-12-19T02:29:18Z",
-   "versionDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
-   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer.ipa",
-   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer.ipa",
-   "size": 3530911,
+   "versionDate": "2026-12-25T02:33:50Z",
+   "versionDescription": "LinkPass fork v1.0.6。- 修复全能签等软件源因文件大小字段为字符串导致无法添加、报“格式错误”的问题（Fixes #5）",
+   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.8/LiveContainer.ipa",
+   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.8/LiveContainer.ipa",
+   "size": 3636200,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
@@ -35,10 +35,34 @@
    "versions": [
     {
      "version": "3.8.16",
+     "date": "2026-12-25T02:33:50Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.8/LiveContainer.ipa",
+     "size": 3636200,
+     "localizedDescription": "LinkPass fork v1.0.6。- 修复全能签等软件源因文件大小字段为字符串导致无法添加、报“格式错误”的问题（Fixes #5）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.8.16",
+     "date": "2026-12-24T06:15:22Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.5/LiveContainer.ipa",
+     "size": 3634521,
+     "localizedDescription": "LinkPass fork v1.0.5。- 多任务模式新增默认开启的「多任务模式不显示」开关，避免再出现悬浮返回按钮重叠\n- 多任务新增右缘底部横滑切换应用手势，同时避开原版右缘唤出 Dock 的触发带\n- 开启「隐藏折叠 Dock」并折叠后改为真正隐藏视图（不再挡住边缘触摸）\n- 新增宿主侧最大化还原按钮：仅在窗口最大化且 Dock 折叠隐藏顶栏时显示，沿用你设置的悬浮返回按钮样式与位置，支持拖拽吸附和闲置淡出\n\n内部版本号为 3.8.16。\n",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.8.16",
+     "date": "2026-12-23T03:20:50Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.4/LiveContainer.ipa",
+     "size": 3616280,
+     "localizedDescription": "LinkPass fork v1.0.4。- 修复证书导入、删除、刷新点了没反应，要退回上一级才弹窗的问题\n- 更新应用时进度直接显示在原图标上；下载占位图标按当前排序落位\n- 软件源新增「可更新」，按源分组和全部软件都可以看到，软件源标签带数量角标\n- GitHub 令牌改为独立设置页，附创建令牌指引\n- 新增忽略更新：可忽略此版本或此应用，在设置「已忽略更新」里管理\n- 修复冷启动后首次打开软件源卡顿、标签切换动画冻住的问题\n- 软件源应用较多时滚动卡顿优化，列表结果缓存复用\n- 设置页重新分组：外观单独一页（主屏幕背景直接展开）\n- 悬浮返回按钮改版：液态玻璃背景、闲置自动淡出，边距可调；胶囊宽度/长度可分别调整，移除水滴样式（原水滴自动改为胶囊）\n- 主页长按菜单显示应用版本号\n\n内部版本号为 3.8.16。",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.8.16",
      "date": "2026-12-19T02:29:18Z",
      "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer.ipa",
      "size": 3530911,
-     "localizedDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
+     "localizedDescription": "LinkPass fork v1.0.3。同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
      "minOSVersion": "15.0"
     },
     {
@@ -63,11 +87,11 @@
    "tintColor": "007AFF",
    "category": "utilities",
    "version": "3.8.16",
-   "versionDate": "2026-12-19T02:29:18Z",
-   "versionDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
-   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer%2BSideStore.ipa",
-   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer%2BSideStore.ipa",
-   "size": 22487148,
+   "versionDate": "2026-12-25T02:33:50Z",
+   "versionDescription": "LinkPass fork v1.0.6。- 修复全能签等软件源因文件大小字段为字符串导致无法添加、报“格式错误”的问题（Fixes #5）",
+   "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.8/LiveContainer%2BSideStore.ipa",
+   "down": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.8/LiveContainer%2BSideStore.ipa",
+   "size": 22592438,
    "minOSVersion": "15.0",
    "type": 0,
    "lock": "0",
@@ -75,10 +99,34 @@
    "versions": [
     {
      "version": "3.8.16",
+     "date": "2026-12-25T02:33:50Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.8/LiveContainer%2BSideStore.ipa",
+     "size": 22592438,
+     "localizedDescription": "LinkPass fork v1.0.6。- 修复全能签等软件源因文件大小字段为字符串导致无法添加、报“格式错误”的问题（Fixes #5）",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.8.16",
+     "date": "2026-12-24T06:15:22Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.5/LiveContainer%2BSideStore.ipa",
+     "size": 22590755,
+     "localizedDescription": "LinkPass fork v1.0.5。- 多任务模式新增默认开启的「多任务模式不显示」开关，避免再出现悬浮返回按钮重叠\n- 多任务新增右缘底部横滑切换应用手势，同时避开原版右缘唤出 Dock 的触发带\n- 开启「隐藏折叠 Dock」并折叠后改为真正隐藏视图（不再挡住边缘触摸）\n- 新增宿主侧最大化还原按钮：仅在窗口最大化且 Dock 折叠隐藏顶栏时显示，沿用你设置的悬浮返回按钮样式与位置，支持拖拽吸附和闲置淡出\n\n内部版本号为 3.8.16。\n",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.8.16",
+     "date": "2026-12-23T03:20:50Z",
+     "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.4/LiveContainer%2BSideStore.ipa",
+     "size": 22572511,
+     "localizedDescription": "LinkPass fork v1.0.4。- 修复证书导入、删除、刷新点了没反应，要退回上一级才弹窗的问题\n- 更新应用时进度直接显示在原图标上；下载占位图标按当前排序落位\n- 软件源新增「可更新」，按源分组和全部软件都可以看到，软件源标签带数量角标\n- GitHub 令牌改为独立设置页，附创建令牌指引\n- 新增忽略更新：可忽略此版本或此应用，在设置「已忽略更新」里管理\n- 修复冷启动后首次打开软件源卡顿、标签切换动画冻住的问题\n- 软件源应用较多时滚动卡顿优化，列表结果缓存复用\n- 设置页重新分组：外观单独一页（主屏幕背景直接展开）\n- 悬浮返回按钮改版：液态玻璃背景、闲置自动淡出，边距可调；胶囊宽度/长度可分别调整，移除水滴样式（原水滴自动改为胶囊）\n- 主页长按菜单显示应用版本号\n\n内部版本号为 3.8.16。",
+     "minOSVersion": "15.0"
+    },
+    {
+     "version": "3.8.16",
      "date": "2026-12-19T02:29:18Z",
      "downloadURL": "https://github.com/LinkPass888/LiveContainer/releases/download/v1.0.3/LiveContainer%2BSideStore.ipa",
      "size": 22487148,
-     "localizedDescription": "同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
+     "localizedDescription": "LinkPass fork v1.0.3。同步上游修复：含多架构/旧切片的 IPA 签名失败、隐藏应用区点按误触验证。提供独立版与 +SideStore 整合版。软件内部版本号为 3.8.16。",
      "minOSVersion": "15.0"
     },
     {

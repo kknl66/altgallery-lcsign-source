@@ -1,0 +1,5 @@
+# TMDB 分流（策略写在配置 RULE-SET 行，建议 Proxy 组）
+DOMAIN-SUFFIX,themoviedb.org
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN,tmdb-image-prod.b-cdn.net
+DOMAIN,tmdb-web-image-prod.b-cdn.net
